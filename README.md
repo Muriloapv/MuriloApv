@@ -1,9 +1,9 @@
 # Olá, eu sou Murilo Varoto.
 
-Engenheiro de Software e desenvolvedor de software em Maringá, Paraná. Trabalho com desenvolvimento back-end, sistemas de gestão, integrações e automações, buscando transformar necessidades reais em soluções práticas.
+Engenheiro de Software e desenvolvedor de software em Maringá, Paraná. Trabalho como desenvolvimento Full Stack, sistemas de gestão, integrações e automações, buscando transformar necessidades reais em soluções práticas.
 
-- 💼 Desenvolvedor de Software na **Precode — Soluções em E-commerce**.
-- 🎓 Formado em **Engenharia de Software pela UniCesumar**, em junho.
+- 💼 Desenvolvedor de Software Full Stack na **Precode — Soluções em E-commerce**.
+- 🎓 Formado em **Engenharia de Software pela UniCesumar**.
 - 🤖 Interesse em inteligência artificial aplicada ao desenvolvimento de software e à automação.
 
 ## No que eu trabalho
