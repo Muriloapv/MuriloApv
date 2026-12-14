@@ -1,15 +1,15 @@
 # Olá, eu sou Murilo Varoto.
 
-Engenheiro de Software e desenvolvedor de software em Maringá, Paraná. Trabalho como desenvolvimento Full Stack, sistemas de gestão, integrações e automações, buscando transformar necessidades reais em soluções práticas.
+Engenheiro de Software e desenvolvedor Full Stack em Maringá, Paraná. Sou curioso por natureza e me motiva transformar problemas reais em soluções práticas por meio da tecnologia. Atuo no desenvolvimento de sistemas, integrações e automações, sempre em busca de aprendizado e melhoria contínua.
 
-- 💼 Desenvolvedor de Software Full Stack na **Precode — Soluções em E-commerce**.
+- 💼 Desenvolvedor Full Stack na **Precode — Soluções em E-commerce**, atuando em integrações de e-commerce e na melhoria contínua do **LinkHub**.
 - 🎓 Formado em **Engenharia de Software pela UniCesumar**.
 - 🤖 Interesse em inteligência artificial aplicada ao desenvolvimento de software e à automação.
 
 ## No que eu trabalho
 
 - **Back-end e APIs:** desenvolvimento de aplicações e serviços com Node.js, TypeScript e NestJS.
-- **Sistemas e integrações:** experiência com sistemas ERP, e-commerce e projetos de gestão.
+- **Sistemas e integrações:** desenvolvimento de integrações para e-commerce e melhoria contínua do LinkHub, além de experiência com sistemas ERP e projetos de gestão.
 - **Automação e IA:** exploração de inteligência artificial no desenvolvimento e criação de soluções para automatizar processos.
 - **Infraestrutura:** uso de Docker, RabbitMQ, Vercel e VPS para apoiar aplicações, mensageria e deploy.
 - **Dados:** trabalho com bancos de dados relacionais e não relacionais, incluindo PostgreSQL e MongoDB.
@@ -34,6 +34,7 @@ Engenheiro de Software e desenvolvedor de software em Maringá, Paraná. Trabalh
 | --- | --- |
 | **Zelo** | Projeto em desenvolvimento para apoiar a rotina de medicamentos e a organização do cuidado, com aplicativo e portal médico. Construído com Flutter, React, NestJS e PostgreSQL. |
 | [**AgroMind**](https://agromindbot.vercel.app/) | Plataforma de gestão de safras com lançamentos pelo WhatsApp, acompanhamento financeiro em dashboard e relatórios para produtores rurais. |
+| [**Controle de Fermentação**](https://github.com/Muriloapv/controle_fermentacao) | Sistema Full Stack para acompanhar a fermentação de cervejas artesanais, com gestão de tanques, lotes, parâmetros e histórico. Desenvolvido com ASP.NET Core, React, TypeScript e PostgreSQL. |
 | [**LUVR — Gestão moteleira**](https://github.com/luvr-motel/back-end) | Sistema de gestão no qual atuei no back-end, desenvolvendo rotinas de clientes, estoque e locação de suítes com NestJS, TypeScript, PostgreSQL e Docker. |
 | [**GSV Crawler**](https://github.com/Muriloapv/GSV_crawler-) | Automação de consultas em portais públicos, com extração e organização de dados usando Python e Playwright. |
 | [**Hub Marketplaces**](https://github.com/Muriloapv/hub_Marketplaces) | Projeto em PHP relacionado a marketplaces. |
